@@ -33,15 +33,24 @@ class Day2Test {
 
     @Test
     void solveSecondPartExample() throws IOException {
-        List<String> input = Files.readAllLines(Path.of("src/test/resources/input/2026/day2/second-example.txt"));
-        long result = Day2.solve2(input);
-        assertEquals(193050, result);
+        long result = 0;
+        result= Day2.solve2("rybryb");
+        assertEquals(32, result);
+
+        result= Day2.solve2("vrvbvg");
+        assertEquals(33, result);
+
+        result= Day2.solve2("groovyyoyo");
+        assertEquals(55, result);
+
+        result= Day2.solve2("roygbvroygbvroygbv");
+        assertEquals(103, result);
     }
 
     @Test
     void solveSecondPartPuzzle() throws IOException {
-        List<String> input = Files.readAllLines(Path.of("src/test/resources/input/2026/day2/second-puzzle.txt"));
+        String input = Files.readString(Path.of("src/test/resources/input/2026/day2/second-puzzle.txt"));
         long result = Day2.solve2(input);
-        assertEquals(193050, result);
+        assertEquals(6427, result);
     }
 }
