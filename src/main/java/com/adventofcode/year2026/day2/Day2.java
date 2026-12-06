@@ -1,22 +1,19 @@
 package com.adventofcode.year2026.day2;
 
-import java.util.HashMap;
-import java.util.Map;
-
 public class Day2 {
 
     public static long solve(String input) {
         String pattern = "roygbv";
-        String path = pattern.repeat(input.length());
+        String path = pattern.repeat(2);
 
-        long distance = 0;
+        int distance = 0;
         int currentPosition = 0;
 
         char[] commands = input.toCharArray();
-        for (int i = 0; i < commands.length; i++) {
-            int commandPosition = path.indexOf(commands[i], currentPosition + 1);
+        for (char command : commands) {
+            int commandPosition = path.indexOf(command, currentPosition + 1);
             distance += (commandPosition - currentPosition);
-            currentPosition = commandPosition;
+            currentPosition = (distance % 6);
         }
 
         return distance;
@@ -24,7 +21,7 @@ public class Day2 {
 
     public static long solve2(String input) {
         String pattern = "roygbv";
-        String path = pattern.repeat(input.length());
+        String path = pattern.repeat(2);
 
         int distance = 0;
         int currentPosition = 0;

@@ -6,13 +6,12 @@ import org.junit.jupiter.api.Test;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class Day2Test {
     @Test
-    void solveFirstPartExample() throws IOException {
+    void solveFirstPartExample() {
         long result = 0;
         result= Day2.solve("roygbv");
         assertEquals(11, result);
@@ -32,7 +31,7 @@ class Day2Test {
     }
 
     @Test
-    void solveSecondPartExample() throws IOException {
+    void solveSecondPartExample() {
         long result = 0;
         result= Day2.solve2("rybryb");
         assertEquals(32, result);
