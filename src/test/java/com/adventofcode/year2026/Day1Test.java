@@ -29,12 +29,14 @@ class Day1Test {
     @Test
     void solveSecondPartExample() throws IOException {
         List<String> input = Files.readAllLines(Path.of("src/test/resources/input/2026/day1/second-example.txt"));
-        assertNotNull(input);
+        long result = Day1.solve2(input);
+        assertEquals(193050, result);
     }
 
     @Test
     void solveSecondPartPuzzle() throws IOException {
         List<String> input = Files.readAllLines(Path.of("src/test/resources/input/2026/day1/second-puzzle.txt"));
-        assertNotNull(input);
+        long result = Day1.solve2(input);
+        assertEquals(193050, result);
     }
 }

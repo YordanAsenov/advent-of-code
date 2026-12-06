@@ -25,8 +25,20 @@ public class Day1 {
         return first * second * third;
     }
 
-    public static int solve2(List<String> input) {
-        int result = 0;
-        return result;
+    public static long solve2(List<String> input) {
+        Map<String, Integer> items = new HashMap<>();
+        for (String item : input) {
+            items.put(item, items.getOrDefault(item, 0) + 1);
+        }
+        ArrayList<String> orderedItems = items.entrySet().stream()
+                .sorted(Map.Entry.<String, Integer>comparingByValue())
+                .map(Map.Entry::getKey)
+                .collect(Collectors.toCollection(ArrayList::new));
+
+        var first = Long.parseLong(orderedItems.get(0));
+        var second = Long.parseLong(orderedItems.get(1));
+        var third = Long.parseLong(orderedItems.get(2));
+
+        return first * second * third;
     }
 }
