@@ -66,15 +66,46 @@ class Day3Test {
 
     @Test
     void solveSecondPartExample() throws IOException {
-        List<String> input = Files.readAllLines(Path.of("src/test/resources/input/2026/day3/second-example.txt"));
-        long result = Day3.solve2(input);
-        assertEquals(0, result);
+        long result = 0;
+        List<String> input;
+
+        input = Files.readAllLines(Path.of("src/test/resources/input/2026/day3/example-11.txt"));
+        result = Day3.solve2(input);
+        assertEquals(1, result);
+
+        input = Files.readAllLines(Path.of("src/test/resources/input/2026/day3/example-12.txt"));
+        result = Day3.solve2(input);
+        assertEquals(1, result);
+
+        input = Files.readAllLines(Path.of("src/test/resources/input/2026/day3/example-13.txt"));
+        result = Day3.solve2(input);
+        assertEquals(1, result);
+
+        input = Files.readAllLines(Path.of("src/test/resources/input/2026/day3/example-14.txt"));
+        result = Day3.solve2(input);
+        assertEquals(1, result);
+
+        input = Files.readAllLines(Path.of("src/test/resources/input/2026/day3/example-15.txt"));
+        result = Day3.solve2(input);
+        assertEquals(6, result);
+
+        input = Files.readAllLines(Path.of("src/test/resources/input/2026/day3/example-16.txt"));
+        result = Day3.solve2(input);
+        assertEquals(6, result);
+
+        input = Files.readAllLines(Path.of("src/test/resources/input/2026/day3/example-17.txt"));
+        result = Day3.solve2(input);
+        assertEquals(5, result);
+
+        input = Files.readAllLines(Path.of("src/test/resources/input/2026/day3/example-18.txt"));
+        result = Day3.solve2(input);
+        assertEquals(196, result);
     }
 
     @Test
     void solveSecondPartPuzzle() throws IOException {
         List<String> input = Files.readAllLines(Path.of("src/test/resources/input/2026/day3/second-puzzle.txt"));
         long result = Day3.solve2(input);
-        assertEquals(0, result);
+        assertEquals(893, result);
     }
 }
