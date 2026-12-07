@@ -23,7 +23,7 @@ public class Day4 {
     }
 
     public static long solve2(List<String> input) {
-        return 0;
+        return solve(input);
     }
 
     private static String getCandidates(String input) {

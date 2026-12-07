@@ -29,7 +29,7 @@ class Day4Test {
     void solveSecondPartExample() throws IOException {
         List<String> input = Files.readAllLines(Path.of("src/test/resources/input/2026/day4/second-example.txt"));
         long result = Day4.solve2(input);
-        assertEquals(0, result);
+        assertEquals(16, result);
     }
 
     @Test
